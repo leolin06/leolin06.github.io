@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>High-throughput inspection fixture | Leo Lin</title><meta name="description" content="At Kardium, I built an inspection fixture that greatly increased efficiency of the inspection procedure of this screw-like part used our catheter product. It is an upgraded version of a previous fixturing setup used.">
+<link rel="icon" href="Leo-Lin.svg"><link rel="stylesheet" href="portfolio.css">
+
+</head><body id="top">
+<header><nav class="wrap">
+<a class="brand" href="index.html"><img src="wordmark.svg" alt="Leo Lin" width="48" height="60"></a>
+<a href="index.html#projects">Projects</a><a href="experience.html">Résumé &amp; Experience</a><a href="about.html">About Me</a><a class="contact" href="#contact">Contact</a>
+</nav></header>
+<main class="wrap fixture"><a class="back" href="index.html#projects">All projects</a><article>
+<h1 class="" data-doc="0">High-throughput inspection fixture</h1>
+<div class="strip  photo-row"><a href="uploads/1ffbb6d5-7603-4c2a-858b-ab0a8d2b013e.png"><img src="uploads/1ffbb6d5-7603-4c2a-858b-ab0a8d2b013e.png" alt="Assembled fixture on the bench" loading="lazy" class="portfolio-sized portfolio-width-100"></a><a href="media/inspection-stage.jpg"><img src="media/inspection-stage.jpg" alt="Inspection fixture on the glass stage" class="portfolio-sized portfolio-width-100"></a></div>
+<p class="introtext" data-doc="2">At Kardium, I built an inspection fixture that greatly increased efficiency of the inspection procedure of this screw-like part used our catheter product. It is an upgraded version of a previous fixturing setup used.</p>
+<div class="strip "><video aria-label="Loading a mockup by hand" preload="none" poster="media/rack-insert.jpg" src="media/rack-insert.mp4" controls="" muted="" loop="" playsinline=""></video></div>
+<p class="caption" data-doc="4">Loading a mockup by hand. The white racks align and hold every part at a fixed angle for inspection, and can flip into two different inspection configurations</p>
+<ul class="specs">
+<li class="" data-doc="5">Result: decreased overall inspection time by about ~60% per part after a two-person test over 5 minutes.</li>
+<li class="" data-doc="6">• Combines two measurement procedures into one fixture, and improves the loading process to be much more lenient to operator error.</li>
+<li class="" data-doc="7">• Holds 70 parts per batch, a 75% increase over the previous jig.</li>
+<li class="" data-doc="8">• Added a tactile click mechanism in the bottom to provide user feedback and indicates rack deployment position. </li><li>• All rack sections are modular so parts can be swapped out easily in case of wear, damage, or manufacturing issues.</li>
+<li class="" data-doc="9">• Manufactured out of 3D printed PLA using DFMA principles such as consideration of layer lines and supports.</li>
+</ul>
+<h2 class="" data-doc="10">Context</h2>
+<p class="" data-doc="11">As our metrology team runs inspections for hundreds of different part models, many of them have attributes that need to be inspected on all 100% of incoming samples. This leads to some batches needing thousands of samples to be inspected.</p>
+<p class="" data-doc="12">We have two machines at the lab that thankfully make batch inspections a lot easier, the Keyence IM and Mitutoyo QuickVision (QV). Both rely on calibrated cameras to take a picture of as many parts as possible on a glass platform, before performing visual inspection from above in 2D.</p>
+<p class="" data-doc="13">Which brings us to one part in particular which is shaped like a screw. (This is a mockup model that I made, as the real part itself is under NDA.)</p>
+<p class="" data-doc="14">There are two specific attributes that need to be inspected fully, the hole size from above and the head size from the side as the real part is slightly drafted.</p>
+<div class="strip single"><figure class="captioned-media"><a href="media/sample.jpg"><img src="media/sample.jpg" alt="Simplified screw-like part" loading="lazy" class="portfolio-sized portfolio-width-60"></a><figcaption>Mockup of part</figcaption></figure></div>
+<p class="" data-doc="16">Previous solutions included using two separate fixturing setups to hold the part vertically and one to hold it horizontally to see the side profile.</p>
+<p class="" data-doc="17">However, this is inefficient as there was precise alignment necessary to hold the part in the correct orientation. In the end, the old fixturing setup was slow and super tedious.</p>
+<p class="subhead" data-doc="18">This leads us to our main design goals:</p>
+<ul>
+<li class="" data-doc="19">Restrain parts from moving and hold in a reliable position</li>
+<li class="" data-doc="20">Ensure the two critical features are visible and measurable</li>
+</ul>
+<p class="subhead" data-doc="21">Some changes needed from the old fixture:</p>
+<ul>
+<li class="" data-doc="22">Allow for a much more lenient alignment feature</li>
+<li class="" data-doc="23">Be repeatable and allows for multiple to be inspected at the same time</li>
+<li class="" data-doc="24">Can be expanded in case of a bigger machine platform</li>
+<li class="" data-doc="25">Maximize the number of parts that can be inspected per batch</li>
+<li class="" data-doc="26">Be compatible on both machines</li>
+</ul>
+<p class="" data-doc="27">This is a summary of the design objectives I have written in my notebook, there’s more detailed requirements than listed above.</p>
+<h2 class="" data-doc="28">The two-part fixture concept</h2>
+<p class="" data-doc="29">I started by drafting about 15+ ideas I can think of to align the part and automatically orient it.</p>
+<div class="strip single"><figure class="captioned-media"><a href="media/ideas.jpg"><img src="media/ideas.jpg" alt="Notebook of loading concepts" loading="lazy"></a><figcaption>Notebook concepts</figcaption></figure></div>
+<p class="subhead" data-doc="31">For our external search, we got:</p>
+<ul>
+<li class="" data-doc="32">Pharmacy pill fillers</li>
+<li class="" data-doc="33">Gun magazine reloaders</li>
+<li class="" data-doc="34">Two-rack setup for typical screw sorters</li>
+<li class="" data-doc="35">Two-ramp screw sorter</li>
+</ul>
+<p class="subhead" data-doc="36">Fresh ideas:</p>
+<ul>
+<li class="" data-doc="37">Fingers reach in and hold, like an industrial bottle production line almost</li>
+<li class="" data-doc="38">Manual insert slot</li>
+<li class="" data-doc="39">Clamps with a zipper style lock so a ton of parts can be secured in one pass</li>
+<li class="" data-doc="40">Grooved base which naturally aligns concentric objects</li>
+</ul>
+<p class="" data-doc="41">In short, idea phase was pretty messy. However, I got pretty enthusiastic about a few, particularly the two-ramp or two-rack setup for screw sorters I’ve seen online before.</p>
+<p class="" data-doc="42">I got attached to the idea of having a fixture that works in two parts: an autoloader and a rack fixture. The autoloader would line up the parts and drop them into the racks. The racks would hold them in place for inspection.</p>
+<p class="" data-doc="43">This way, you can toss a ton of parts into this alignment fixture and effortlessly have it nearly ready for inspection.</p>
+<h2 class="" data-doc="44">Autoloader concepts</h2>
+<div class="strip "><figure class="captioned-media"><a href="media/rails.jpg"><img src="media/rails.jpg" alt="Two-rail alignment sketch" loading="lazy"></a><figcaption>Ideas for autoaligning</figcaption></figure><figure class="captioned-media"><a href="media/release-sketch.png"><img src="media/release-sketch.png" alt="Release mechanism sketch" loading="lazy"></a><figcaption>Ideas for release</figcaption></figure></div>
+
+<p class="" data-doc="47">Here’s the first prototype for the autoloader and alignment:</p>
+<div class="strip single"><figure class="captioned-media"><a href="media/alignment-cad.png"><img src="media/alignment-cad.png" alt="CAD model of the alignment prototype" loading="lazy"></a><figcaption>Auto-alignment first prototype CAD</figcaption></figure></div>
+<p class="" data-doc="49">It worked super well. Anytime I tossed a part in, it would automatically align as expected and only fall through the round gap.</p>
+<p class="" data-doc="50">I started with single-part prototypes so I could check dimensions and clearances. I also checked with operators to see if the design worked the way they needed it to.</p>
+<h2 class="" data-doc="52">Autoloader release mechanism </h2>
+<p class="" data-doc="53">I then made a second prototype implementing the opening locks, actuated by hand motion. The idea was to semi-automate this later with a slider that will unlock all locks in one swift motion.</p>
+<div class="strip "><a href="media/lock-cad.png"><img src="media/lock-cad.png" alt="CAD model of the release" loading="lazy" class="portfolio-sized portfolio-width-100"></a><a href="media/lock-print.jpg"><img src="media/lock-print.jpg" alt="Printed release prototype" loading="lazy" class="portfolio-sized portfolio-width-72"></a></div>
+<p class="" data-doc="55">Also worked super well. Releasing the parts was super easy and surprisingly smooth.</p>
+<h2 class="" data-doc="56">Inspection rack prototypes</h2>
+<p class="" data-doc="57">Here was the initial rack prototype which got scaled up and multiplied. The angled ramps on the inside are there to align the part in a fixed orientation for inspection. Working with a single part just to test feasibility for this example.</p>
+<div class="strip solo"><video aria-label="First rack insert" preload="none" poster="media/first-insert.jpg" src="media/first-insert.mp4" controls="" muted="" loop="" playsinline=""></video></div>
+<p class="" data-doc="59">This got scaled up to these 8-slot racks, and eventually a 1 row module with 10 slots after a few more prototypes in between.</p>
+<div class="strip single"><figure class="captioned-media"><a href="uploads/e68e6da4-814e-41b8-8624-e88b9e811f66.webp"><img src="uploads/e68e6da4-814e-41b8-8624-e88b9e811f66.webp" alt="Rack prototypes in different sizes" loading="lazy" class="portfolio-sized portfolio-width-100"></a><figcaption>Some prototype versions going left to right, though there were a few more not in frame.</figcaption></figure></div>
+<h2 class="" data-doc="61">Scaling up the autoloader</h2>
+<p class="" data-doc="62">After making the pink autoloader prototype, I tried scaling it up to see what it would look like on a larger scale. I made the cam slot piece out of laser-cut acrylic and sandwiched it between the ramps and a laser-cut delrin cover.</p>
+<div class="strip "><a href="media/release-linkage.jpg"><img src="media/release-linkage.jpg" alt="Sliding release with the cover off" loading="lazy"></a></div>
+<p class="caption" data-doc="63">Cam-slot sliding release with the cover off. 
+</p>
+
+<p class="" data-doc="65">Unfortunately, the cam would constantly get stuck and failed to open the sliders fully. But more importantly, I noticed some fundamental performance issues on a large scale, so I made a one-row module to test its performance on a singular rack to see if it can still be scaled.</p>
+<div class="strip "><figure class="captioned-media"><video aria-label="Testing one row" preload="none" poster="media/loader-trial.jpg" src="media/loader-trial.mp4" controls="" muted="" loop="" playsinline=""></video><figcaption>Randomly throwing parts into autoloader to see if it would align.</figcaption></figure><figure class="captioned-media"><video aria-label="Transfer to the rack" preload="none" poster="media/rack-transfer.jpg" src="media/rack-transfer.mp4" controls="" muted="" loop="" playsinline=""></video><figcaption>Trying to align parts with inspection rack fixture.</figcaption></figure></div>
+<p class="" data-doc="68">I notice how the parts would have trouble falling into both the rack fixture and the autoloader, and getting stuck in random angles.  Even after tinkering with many more prototype variations, this seems to be a fundamental problem that couldn’t really be solved easily. I could have increased the tolerance size for the slot racks, but if I did that the parts wouldn’t be constrained properly at all for inspection which is what we wanted to avoid at all costs.</p><p class="" data-doc="70">Even with the autoloader, I still had to make sure the parts were roughly lined up and ensure that it was seated properly in the rack fixture after release.</p>
+<h2 class="" data-doc="69">Ditching the autoloader</h2>
+
+<p class="" data-doc="71">It was important to note that even in the ideal case that all parts go perfectly, by the time I tried to set up the auto loader, I noticed it would be much easier and faster to just load the racks directly by hand.</p>
+<p class="" data-doc="72">It was at this point that I made the call to scrap the autoloader jig. 
+</p>
+<p class="" data-doc="73">But all is good however, as I made the final revision and manufactured it. </p><p class="editor-text">With the old setup, everything had to be aligned properly. I made improvements to the fixture and allowed it to combine two measurement processes into one, but with the autoloader it wasted time to get parts aligned and setup, effectively being less efficient than not using the loader at all.</p><h2 class="editor-text">Modular design</h2><p class="editor-text">I made the rack fixture modular incase there were manufacturing issues. This turned out to be a great idea in hindsight as it saved me a lot of time while I was manufacturing the fixture.</p>
+<p class="" data-doc="74">For the jig to be useful for inspection, the bottom surface had to be as smooth as possible.</p>
+<p class="" data-doc="75">I ended up reprinting quite a few sections. The bottom had to sit flat on the glass, and even a little warping could make the fixture wobble.</p><p class="editor-text">However, since the entire fixture was 3D-printed, I was inevitably going to run into issues with warping and wobbling. 
+As such, there were many reprints as parts would warp.</p>
+<p class="" data-doc="76">This is where making the rack modular saved me a ton of time. If one section warped, I could reprint just that section and keep the rest.</p>
+<h2 class="" data-doc="77">How good was the fixture in the end?</h2>
+<p class="editor-text">I timed myself and another operator using both fixtures in a five-minute test. We got pretty similar results. Even without the autoloader, the new rack cut setup time per part by about 60% from about 2.98 seconds per part down to 1.02 seconds.</p>
+<p class="" data-doc="79">Although every part had to be loaded by hand, it was much easier to use and removed the need to load two separate fixtures.</p><h2 class="editor-text">Lessons learned</h2><p class="editor-text">I think the biggest lesson is that even if you have grand ideas, sometimes the best solutions are usually the simplest and most dumbed down. I most likely could have spent more time refining the main fixture to be even more user friendly instead of designing an ambitious separate fixture that would ultimately end up not being used.  </p>
+</article><div class="next"><a href="index.html#projects">All projects</a><a href="tailboom-mount.html">Next project · Tailboom mount</a></div></main><footer class="wrap row" id="contact"><h2>Get in touch</h2><div><a href="mailto:leolin.0634@gmail.com">leolin.0634@gmail.com</a> <a href="https://www.linkedin.com/in/leo-lin06/">LinkedIn</a></div></footer><script defer src="portfolio.js"></script></body></html>

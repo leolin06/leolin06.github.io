@@ -1,0 +1,36 @@
+<div inert id="studio" role="region" aria-label="Portfolio editing tools">
+ <div class="tools top">
+  <div class="editor-title"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m16 4 4 4M4 20l5-1L21 7a2.8 2.8 0 0 0-4-4L5 15z"/></svg> Editor</div>
+  <label class="page-select"><select id="pages" aria-label="Choose page"></select></label>
+  <div id="state" role="status">Loading…</div>
+  <button id="undo" title="Undo" aria-label="Undo"><svg viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M4 11h10a6 6 0 0 1 6 6v2"/></svg></button>
+  <button id="redo" title="Redo" aria-label="Redo"><svg viewBox="0 0 24 24"><path d="m15 5 6 6-6 6m5-6H10a6 6 0 0 0-6 6v2"/></svg></button>
+  <button id="mobile" aria-pressed="false">Mobile</button><button id="preview" aria-pressed="false">Preview</button><button id="save" class="solid" disabled>Save</button>
+ </div>
+ <div class="tools lower">
+  <button id="edit">Edit</button><button id="copy">Copy</button><button id="cut">Cut</button><button id="paste">Paste</button>
+  <div class="divider"></div>
+  <button data-add="text">+ Text</button><button data-add="callout">+ Callout</button><button data-add="divider">+ Divider</button><button data-add="photo">+ Photo</button><button data-add="video">+ Video</button><button data-add="module">+ Module</button><button data-add="project">+ Project</button>
+  <div class="divider"></div>
+  <div class="spacing-tools" role="group" aria-label="Block layout">
+   <select id="blockWidth" aria-label="Block width" title="Set block width" disabled>
+    <option value="auto">Auto width</option><option value="full">Full width</option><option value="standard">Standard</option><option value="narrow">Narrow</option>
+   </select>
+   <button id="outdent" title="Outdent" aria-label="Outdent" disabled><svg viewBox="0 0 24 24"><path d="M3 4h18M3 20h18M12 9h9M12 15h9M7 9l-4 3 4 3"/></svg></button>
+   <span id="depth" aria-live="polite"></span>
+   <button id="indent" title="Indent" aria-label="Indent" disabled><svg viewBox="0 0 24 24"><path d="M3 4h18M3 20h18M12 9h9M12 15h9M3 9l4 3-4 3"/></svg></button>
+  </div>
+  <button id="up" aria-label="Move earlier" title="Move earlier"><svg viewBox="0 0 24 24"><path d="m5 14 7-7 7 7"/></svg></button>
+  <button id="down" aria-label="Move later" title="Move later"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+  <button id="remove" class="danger">Delete</button><button id="keys" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">?</button><button id="topbar">Top bar</button><button id="manage">Page options</button>
+ </div>
+ <div id="hint"></div>
+ <div id="save-error" role="alert" hidden><span></span> <a href="/editor/" target="_blank" rel="noopener noreferrer">Open latest</a> <button type="button" id="dismiss">Dismiss</button></div>
+</div>
+<div id="canvas"></div>
+<div id="media-tools"></div>
+<div id="phone" hidden><iframe sandbox="allow-same-origin" title="Mobile portfolio preview"></iframe></div>
+<dialog id="popup" aria-labelledby="dialogTitle"><form id="form"><h2 id="dialogTitle"></h2><div id="fields"></div><div id="errors" role="alert"></div><div class="end"><button type="button" id="cancel">Cancel</button><button class="solid" id="apply">Apply</button></div></form></dialog>
+<div id="notice" role="status" hidden></div>
+<button id="grip" type="button" aria-label="Drag to reorder" hidden><svg viewBox="0 0 16 22" width="16" height="22" fill="currentColor" aria-hidden="true"><circle cx="5" cy="5" r="1.8"/><circle cx="11" cy="5" r="1.8"/><circle cx="5" cy="11" r="1.8"/><circle cx="11" cy="11" r="1.8"/><circle cx="5" cy="17" r="1.8"/><circle cx="11" cy="17" r="1.8"/></svg></button>
+<div id="drop-line" hidden></div>

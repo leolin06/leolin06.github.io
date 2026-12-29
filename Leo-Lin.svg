@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+<title>Leo Lin</title>
+<path fill="#15253c" d="M12 32h5v21q0 2 2 2h10.5v5H18q-6 0-6-6Z"/>
+<path fill="#205bb0" transform="rotate(180 32 32)" d="M12 32h5v21q0 2 2 2h10.5v5H18q-6 0-6-6Z"/>
+</svg>
