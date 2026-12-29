@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="980" viewBox="0 0 78 98">
+<title>Leo Lin</title>
+<g fill="#15253c" transform="translate(44 6) rotate(90)">
+<path transform="scale(1.357142857) translate(-12 -32)" d="M12 32h5v21q0 2 2 2h10.5v5H18q-6 0-6-6Z"/>
+<g transform="translate(8.35 7.98) scale(.79)"><path fill-rule="evenodd" d="M60 28H41C42 34 49 35 55.5 31L59 35C51 42 35 39 35 26C35 9 61 8 60 28ZM41 23.5H54C53 16.5 42 16.5 41 23.5Z"/>
+<circle cx="86" cy="26" r="9.8" fill="none" stroke="#15253c" stroke-width="5.6"/></g>
+</g>
+<g fill="#205bb0" transform="translate(34 92) rotate(-90)">
+<path transform="scale(1.357142857) translate(-12 -32)" d="M12 32h5v21q0 2 2 2h10.5v5H18q-6 0-6-6Z"/>
+<g transform="translate(3 0)"><path d="M37 15.5H43V38H37Z"/><path transform="translate(7 0)" d="M50 14H56V17C61 11 73 12 73 23V38H67V24C67 16 56 17 56 25V38H50Z"/>
+<path d="M40 .4 44.6 5 40 9.6 35.4 5Z"/></g>
+</g></svg>
